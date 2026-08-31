@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+wildfire_work/
+*.keras
+*.h5
+.venv/

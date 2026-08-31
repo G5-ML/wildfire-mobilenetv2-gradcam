@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wildfire-mobilenet-gradcam"
+version = "0.1.0"
+description = "Wildfire classification with MobileNetV2, F2 thresholding, and Grad-CAM"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+py-modules = ["train"]
+
+[tool.setuptools.packages.find]
+include = ["wildfire_mobilenet*"]
+
+[project.scripts]
+wildfire-train = "train:main"
